@@ -126,7 +126,7 @@ public class Main {
                         String newEmail = scanner.nextLine();
                         System.out.println("Enter password: ");
                         String newPassword = scanner.nextLine();
-                        System.out.println("Enter full name: ");
+                        System.out.println("Enter ful sl name: ");
                         String newFullName = scanner.nextLine();
                         System.out.println("Enter address: ");
                         String adress = scanner.nextLine();
